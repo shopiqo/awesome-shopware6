@@ -22,9 +22,8 @@ Every extension is available with flexible monthly rental or one-time purchase a
 ## Fulfillment & Digital Products
 
 - [Print on Demand Connector](https://www.shopiqo.com/en-us/store/shopware/print-on-demand/) - Connect your Shopware 6 store to print-on-demand fulfillment workflows with automated order routing and status tracking.
-- [Git Repository Sales Core](https://www.shopiqo.com/en-us/store/shopware/git-sales-core/) - Sell private Git repositories and source code packages as digital downloadable products with Flysystem caching and paid-order protection.
-- [Git Repository Sales – GitHub Provider](https://www.shopiqo.com/en-us/store/shopware/git-sales-github/) - Connect private GitHub.com and GitHub Enterprise repositories to Git Repository Sales Core for automated branch and tag archive delivery.
-- [Git Repository Sales – GitLab Provider](https://www.shopiqo.com/en-us/store/shopware/git-sales-gitlab/) - Connect private GitLab.com and Self-Hosted GitLab repositories (including nested subgroups) to Git Repository Sales Core.
+- [Git Repository Sales – GitHub Provider](https://www.shopiqo.com/en-us/store/shopware/git-sales-github/) - Connect private GitHub.com and GitHub Enterprise repositories to sell and deliver branches and tags as automated ZIP downloads.
+- [Git Repository Sales – GitLab Provider](https://www.shopiqo.com/en-us/store/shopware/git-sales-gitlab/) - Connect private GitLab.com and Self-Hosted GitLab repositories (including nested subgroups) to sell and deliver branches and tags as automated ZIP downloads.
 
 ## SEO & Crawlers
 
