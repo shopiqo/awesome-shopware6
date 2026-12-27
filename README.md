@@ -45,6 +45,7 @@ Every extension is available with flexible monthly rental or one-time purchase a
 ## Legal & Accessibility
 
 - [Digital Revocation Button](https://www.shopiqo.com/en-us/store/shopware/revocation-button/) - Legally compliant digital revocation button and two-step online withdrawal form per EU Directive 2023/2673 (§ 356a BGB).
+- [EU Legal Guarantee Notice & GARAN Label](https://www.shopiqo.com/en-us/store/shopware/legal-guarantee-notice/) - Embed the EU harmonised legal guarantee notice (Annex I) and optional GARAN producer durability label (Annex II) across storefront, checkout, CMS, and order confirmation emails per Directive (EU) 2024/825.
 - [Omnibus Price History (PAngV)](https://www.shopiqo.com/en-us/store/shopware/omnibus-price-history/) - Automatically record and display the lowest 30-day price for strikethrough and promotional prices per EU Omnibus Directive (2019/2161) and PAngV.
 - [GPSR Product Safety Manager](https://www.shopiqo.com/en-us/store/shopware/gpsr-product-safety/) - Centrally manage manufacturer details, EU responsible persons, safety warnings, and PDF data sheets per EU GPSR (2023/988).
 - [GDPR Data Anonymizer & Retention](https://www.shopiqo.com/en-us/store/shopware/gdpr-data-anonymizer/) - Automatically anonymize expired guest orders, abandoned carts, and logs according to configurable GDPR retention policies.
