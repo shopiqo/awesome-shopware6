@@ -15,6 +15,7 @@ Every extension is available with flexible monthly rental or one-time purchase a
 
 ## Sales, B2B & Conversion
 
+- [Configurable Products](https://www.shopiqo.com/en-us/store/shopware/configurable-products/) - Turn complex variants and personalized products into an interactive Shopware 6 configurator with live pricing formulas, dependency rules, safe-zone previews, and BOM export.
 - [Price on Request](https://www.shopiqo.com/en-us/store/shopware/price-on-request/) - Hide prices selectively per product, category, or Rule Builder condition and capture B2B quote requests directly in your storefront.
 - [B2B Quick Order & CSV Upload](https://www.shopiqo.com/en-us/store/shopware/b2b-quick-order/) - Enable bulk ordering by SKU, spreadsheet copy-paste, and CSV file upload directly in the storefront and customer account.
 - [Quote-to-Order Management](https://www.shopiqo.com/en-us/store/shopware/quote-to-order/) - Calculate custom B2B quotes in the Administration, send branded PDF proposals, and let buyers convert accepted quotes into orders in one click.
